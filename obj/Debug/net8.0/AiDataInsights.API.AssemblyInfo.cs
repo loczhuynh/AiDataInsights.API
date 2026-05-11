@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AiDataInsights.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c59068ab5e360afd08e7a21f50e9bec2ed62671")]
 [assembly: System.Reflection.AssemblyProductAttribute("AiDataInsights.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AiDataInsights.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
